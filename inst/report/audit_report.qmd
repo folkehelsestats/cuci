@@ -1,7 +1,7 @@
 ---
 title: "Data Cleaning Report"
-subtitle: "Generated using [cuci](https://folkehelsestats.github.io/cuci)) R package"
-date: "`r format(Sys.time(), '%d %B %Y, %H:%:%M')`"
+subtitle: "Generated using [cuci](https://folkehelsestats.github.io/cuci) R package"
+date: "`r format(Sys.time(), '%d %B %Y, %H:%M:%S')`"
 author: "`r Sys.info()[['user']]`"
 
 
@@ -134,8 +134,8 @@ require manual verification before the cleaned data is used for analysis.
 cards <- list(
   list(val = n_datasets,  lab = "Datasets processed",   col = "#1565c0"),
   list(val = n_exact,     lab = "Exact matches",         col = "#2e7d32"),
-  list(val = n_fuzzy,     lab = "Fuzzy matches ⚠",      col = "#e65100"),
-  list(val = n_predicted, lab = "Predicted matches ⚠⚠", col = "#b71c1c")
+  list(val = n_fuzzy,     lab = "Fuzzy matches 🤔",      col = "#e65100"),
+  list(val = n_predicted, lab = "Predicted matches 💡", col = "#b71c1c")
 )
 
 htmltools::div(
@@ -242,7 +242,7 @@ datatable(
 Columns below were mapped by **fuzzy matching** (possible typos) or
 **keyword prediction** (semantic guessing). Tick off each one after
 verifying it is correct. If a mapping is wrong, add the correct alias
-to `config/variable_map.yaml` and re-run the pipeline.
+to `config/variable_mapXXXX.yaml` and re-run the pipeline.
 
 ```{r review-table}
 review_dt <- master[needs_review == TRUE][order(confidence)]
