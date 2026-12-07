@@ -1,6 +1,6 @@
 ---
 title: "Data Cleaning Report"
-subtitle: "Generated using [cuci](https://folkehelsestats.github.io/cuci) R package"
+subtitle: "Generated using [cuci](https://folkehelsestats.github.io/cuci) R package ver `r packageVersion('cuci')`"
 date: "`r format(Sys.time(), '%d %B %Y, %H:%M:%S')`"
 author: "`r Sys.info()[['user']]`"
 
